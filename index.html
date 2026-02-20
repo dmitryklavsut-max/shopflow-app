@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopFlow — Shop Management Tool</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #2C3E50; background: #F8FAFC; }
+        .header { background: linear-gradient(135deg, #1B3A5C, #2C5F8A); color: #fff; padding: 60px 20px; text-align: center; }
+        .header h1 { font-size: 42px; font-weight: 800; margin-bottom: 12px; }
+        .header h1 span { color: #E8792B; }
+        .header p { font-size: 18px; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        .card { background: #fff; border-radius: 12px; padding: 32px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .card h2 { color: #1B3A5C; font-size: 22px; margin-bottom: 16px; }
+        .card p { line-height: 1.7; color: #5D6D7E; font-size: 15px; }
+        .features { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+        .feature { background: #F2F6FA; border-radius: 8px; padding: 16px; }
+        .feature h3 { color: #1B3A5C; font-size: 15px; margin-bottom: 6px; }
+        .feature p { font-size: 13px; color: #5D6D7E; line-height: 1.5; }
+        .disclaimer { background: #FFF8F0; border: 1px solid #E8792B; border-radius: 8px; padding: 20px; margin-top: 32px; font-size: 13px; color: #5D6D7E; line-height: 1.6; }
+        .disclaimer strong { color: #2C3E50; }
+        .footer { text-align: center; padding: 32px 20px; color: #5D6D7E; font-size: 13px; }
+        .badge { display: inline-block; background: #E8792B; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-top: 16px; }
+        @media (max-width: 600px) { .features { grid-template-columns: 1fr; } .header h1 { font-size: 28px; } }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Shop<span>Flow</span></h1>
+        <p>Internal shop management tool for multi-store Etsy sellers</p>
+        <div class="badge">Seller Tool &bull; Internal Use</div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2>What is EtsyFlow?</h2>
+            <p>
+                ShopFlow is an internal listing management tool designed for Etsy sellers who manage multiple shops. 
+                It streamlines the process of creating, reviewing, and publishing listings across shops while 
+                maintaining full quality control through a human-in-the-loop approval workflow.
+            </p>
+            <p style="margin-top: 12px;">
+                All listings are created as drafts and require manual review and approval before publication. 
+                The tool helps optimize listing titles, tags, and descriptions based on marketplace analytics.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Key Features</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>📝 Draft Management</h3>
+                    <p>Create and manage listing drafts across multiple shops with centralized review and approval workflow.</p>
+                </div>
+                <div class="feature">
+                    <h3>🏷️ Tag Optimization</h3>
+                    <p>Analyze marketplace trends to suggest optimized tags and titles for better listing visibility.</p>
+                </div>
+                <div class="feature">
+                    <h3>📸 Image Management</h3>
+                    <p>Upload and organize product images with proper sizing and optimization for Etsy requirements.</p>
+                </div>
+                <div class="feature">
+                    <h3>📊 Performance Tracking</h3>
+                    <p>Monitor listing views, favorites, and sales to identify optimization opportunities.</p>
+                </div>
+                <div class="feature">
+                    <h3>📅 Scheduled Publishing</h3>
+                    <p>Plan and schedule listing publications with calendar-based management.</p>
+                </div>
+                <div class="feature">
+                    <h3>✅ Human Approval</h3>
+                    <p>Every listing goes through manual review before going live. No automated publishing without approval.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>How It Works</h2>
+            <p>
+                1. Seller uploads product photos and basic information.<br>
+                2. The system generates optimized listing drafts with suggested titles, tags, and descriptions.<br>
+                3. An operator reviews each draft in the dashboard, making edits as needed.<br>
+                4. Approved listings are scheduled for publication at the optimal time.<br>
+                5. Performance metrics are tracked to continuously improve listing quality.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>API Usage</h2>
+            <p>
+                ShopFlow uses the Etsy Open API v3 for the following operations:
+            </p>
+            <p style="margin-top: 8px;">
+                &bull; <strong>Listings</strong> — Creating draft listings, uploading images, updating listing details, managing inventory<br>
+                &bull; <strong>Shops</strong> — Reading shop information and sections<br>
+                &bull; <strong>Receipts</strong> — Reading order data for analytics and fulfillment tracking<br>
+                &bull; <strong>Users</strong> — Authentication and authorization via OAuth 2.0
+            </p>
+            <p style="margin-top: 12px;">
+                All API interactions comply with Etsy's rate limits and caching policies as specified in the API Terms of Use.
+            </p>
+        </div>
+
+        <div class="disclaimer">
+            <strong>Trademark Notice:</strong> The term "Etsy" is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.
+        </div>
+
+        <div class="card" style="margin-top: 24px;">
+            <h2>Contact</h2>
+            <p>
+                For questions about this application, please contact: <strong>klavtarlab@gmail.com</strong>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 ShopFlow. All rights reserved. | 
+        <a href="https://www.etsy.com/de
